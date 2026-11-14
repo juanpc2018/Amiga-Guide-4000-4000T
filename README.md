@@ -321,7 +321,7 @@ because Desktop case is smaller, replacing PSU is Not as common as Replacing Tow
 Seems Original 4000T PSU is a Monster vs. Desktop 4000D & -CR </br>
 has 68% efficiency at Full load. </br>
 4000D PSU has [145w 5v 18A](https://youtube.com/watch?v=DBjQ_mVEn5I?t=734) = 62% </br>
-4000T PSU has 250w 5v 26A = 52% </br>
+4000T PSU has 250w 5v 26A = 52% +8A </br>
 4000-CR have a "Cost Reduced" PSU </br>
 
 Newer PSU's have much better [80 Plus](https://en.wikipedia.org/wiki/80_Plus#Efficiency_level_certifications) Efficiency </br>
@@ -468,6 +468,7 @@ The A3640 Rev3.1 has a small Bug on the silkscreen print, </br>
 3 capacitors polarity is painted backwards, </br>
 Replacing capacitors backwards in some cases, creating a short on the PCB. </br>
 Sollution always check with a DMM the Negative polarity to GND before installing. </br>
+A3640 can be "upgraded" to a 060 with a converter sadnwitch board PCB, but performance is 50% vs. modern 060 accelerator boards. </br>
 
 Accelerators based on Software emulations like [Z3660](https://github.com/shanshe/Z3660) + FPGA board or [PiStorm32 based on Pi4B](https://github.com/michalsc/Emu68/releases/tag/nightly), or [Amibery](https://github.com/BlitterStudio/amiberry/releases) on Synthetic Benchmarks: </br>
 [Amiga Sysinfo 4.x](https://sysinfo.d0.se/) & [xSysinfo](http://aminet.net/package/util/moni/xSysInfo) give very Large [Dhrystones](https://en.wikipedia.org/wiki/Dhrystone) "Integer Test" up to [1.5Million](https://www.youtube.com/watch?v=NDuVh-zOwdc&t=308s) Mflops: 1680, Mips: 1630 on Pi4B, [other](https://www.youtube.com/watch?v=0f8NKcNGm20&t=1856s) </br>
@@ -484,6 +485,7 @@ Real 68k 060 gives : 75K Dhrystones, [56 Mflops & 78 MIPS](https://www.youtube.c
 3D Render Test 060 at 100MHz: [14 sec](https://www.youtube.com/watch?v=QFajUKxel1U&t=1114s) </br>
 Z3660 Emulated UAE JIT 040 100MHz: Dhry: 98K, [Mflops: 16, Mips: 102](https://www.youtube.com/watch?v=QFajUKxel1U&t=1144s) </br>
 3D REnder test: [1min 4sec "64sec"](https://www.youtube.com/watch?v=QFajUKxel1U&t=1206s) </br>
+[WARP 7060](https://www.youtube.com/watch?v=DBjQ_mVEn5I&t=1136s) xSysinfo, Not the same results vs. old Sysinfo. </br>
 
 Dhrystones & Whetstone Not only measure Machine Integer & Floating performance, also compiler optimizations "cheating", </br>
 depends how was [compiled](https://github.com/Keith-S-Thompson/dhrystone/tree/master) from [source](https://github.com/varigit/arm_benchmarks/blob/master/whetstone/whetstone.c).[1](https://www.netlib.org/benchmark/index.html).[2](https://www.netlib.org/benchmark/dhry-c).[3](https://www.netlib.org/benchmark/whetstone.c).[4](https://www.netlib.org/benchmark/whetstonec).[5](http://www.roylongbottom.org.uk/whets.c).[6](https://git.ti.com/cgit/apps/arm_benchmarks/plain/whetstone/whetstone.c) results may vary. </br>
