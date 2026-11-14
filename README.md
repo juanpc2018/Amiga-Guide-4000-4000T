@@ -319,8 +319,10 @@ Many stores sell an ATX to AT converter cable + Switch for Tower </br>
 because Desktop case is smaller, replacing PSU is Not as common as Replacing Tower PSU. </br>
 
 Seems Original 4000T PSU is a Monster vs. Desktop 4000D & -CR </br>
-has 68% efficiency at Full load. </br>
-4000D PSU has [145w 5v 18A](https://youtube.com/watch?v=DBjQ_mVEn5I?t=734) = 62% </br>
+68% efficiency at Full load. </br>
+4000D PSU has 2 models, maybe more: </br>
+Yellow Label: [145w 5v 18A](https://youtube.com/watch?v=DBjQ_mVEn5I?t=734) = 62% </br>
+Lite-On version: [151.6w 5v 20A](https://www.youtube.com/watch?v=Uxr7lIfIkkE&t=273s) 66% </br>
 4000T PSU has 250w 5v 26A = 52% +8A </br>
 4000-CR have a "Cost Reduced" PSU </br>
 
