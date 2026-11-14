@@ -317,7 +317,13 @@ Amigas are Pre-USB era, but today there are several USB cards for Amiga, some be
 
 Many stores sell an ATX to AT converter cable + Switch for Tower </br>
 because Desktop case is smaller, replacing PSU is Not as common as Replacing Tower PSU. </br>
-Original PSU has 68% efficiency at Full load. </br>
+
+Seems Original 4000T PSU is a Monster vs. Desktop 4000D & -CR </br>
+has 68% efficiency at Full load. </br>
+4000D PSU has [145w 5v 18A](https://youtube.com/watch?v=DBjQ_mVEn5I?t=734) = 62% </br>
+4000T PSU has 250w 5v 26A = 52% </br>
+4000-CR have a "Cost Reduced" PSU </br>
+
 Newer PSU's have much better [80 Plus](https://en.wikipedia.org/wiki/80_Plus#Efficiency_level_certifications) Efficiency </br>
 SFF & SFF-L Power Supplys are smaller vs. Standard ATX's PSU's. </br>
 BUT... Older Machines were designed to require more Amps/Watts at 5v rail, and less at 12v, </br>
@@ -325,11 +331,12 @@ Newer machines are the opposite: require more Amps/Watts at 12v rail, and less a
 
 That means: </br>
 Original Amiga 4000T PSU is "250watts total" but has 26 Amps for 5v rail "130w Limit" 52%. </br>
-To replace with a Newer ATX PSU, requires a 850w, smaller PSU's don't have enough Watts at 5v rail. </br>
+To replace with a Newer ATX PSU, requires a 850w-1000w PSU </br>
+smaller PSU's don't have enough Watts at 5v rail. </br>
 
 **Recommended:** </br>
 Titanium, because efficiency lowers -4% to 90% when used at less or more than 50% load, </br>
-[Corsair AX850](https://www.corsair.com/us/en/p/psu/cp-9020151-na/ax-series-ax850-850-watt-80-plus-titanium-certified-fully-modular-atx-psu-cp-9020151-na) has 20A, -6A short 11.8%, AX1000 has 25A, -1A short 12.5%. </br>
+[Corsair AX850](https://www.corsair.com/us/en/p/psu/cp-9020151-na/ax-series-ax850-850-watt-80-plus-titanium-certified-fully-modular-atx-psu-cp-9020151-na) has 20A, -6A short 11.8%, [AX1000](https://www.corsair.com/us/en/p/psu/cp-9020152-na/ax-series-ax1000-1000-watt-80-plus-titanium-certified-fully-modular-atx-psu-cp-9020152-na) has 25A, -1A short 12.5%. </br>
 Silverstone [ST70F-TI](https://www.silverstonetek.com/en/product/info/power-supplies/ST70F-TI/) "700w" is 22A, -4A short on 5V rail. 15.7%  </br>
 Silverstone [SX800-LTI](https://www.silverstonetek.com/en/product/info/power-supplies/SX800-LTI/) "800" SFF-L "Not-ATX size, smaller" is 15A, -11A shorter at 5v. 9.4% </br>
 Silverstone [NJ700](https://www.silverstonetek.com/en/product/info/power-supplies/NJ700/) "700w fanless" is 20A, -6A short. 14.3% </br>
@@ -339,8 +346,6 @@ EVGA [850 T2](https://www.evga.com/products/product.aspx.pn=220-T2-0850-X1.html)
 be quiet! [DARK POWER 14 850W](https://www.bequiet.com/en/powersupply/5790) has 24A, -2A short. 14.1% </br>
 
 26A at 5v is the Theoretic Limit Requirement chosen by Amiga for the 4000T </br>
-some 4000 Amigas have a "Cost Reduced 200w PSU" </br>
-
 **¿does A4000T require all that power at 5v?** </br>
 
 to fully answer that question requires testing under heavy load, </br>
