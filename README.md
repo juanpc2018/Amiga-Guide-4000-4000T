@@ -684,4 +684,4 @@ Amiga port needs much more work in the Music. </br>
 [SuperCars II "AGA"](https://jotd666.itch.io/supercars-2-aga) </br>
 
 https://robsmith-dev.itch.io/ </br>
-Quake for [68060 without an FPU](https://aminet.net/package/game/shoot/tfquake) </br>
+Quake for [68060 without FPU](https://aminet.net/package/game/shoot/tfquake) - [68LC060](https://www.youtube.com/watch?v=9xGHXUM0CwQ) </br>
