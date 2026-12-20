@@ -186,7 +186,7 @@ Emulating a complete PowerPC on x86_64 has High Power consumption, because older
 MISTer complete FPGA emulator based on [Terasic DE-10 Nano](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&No=1046) dev board + custom hats "i/o boards" </br>
 Apollo [Vampire V4](https://www.apollo-computer.com/v4standalone.php) custom [64-bit](http://www.apollo-core.com/index.htm?page=family&tl=7) [080](https://wiki.apollo-computer.com/doku.php?id=apollo_core:start) FPGA CPU accelerator "060 compatible" + [Super-AGA](http://www.apollo-core.com/index.htm?page=chipset) "AGA" compatible </br>
 small stand alone complete FPGA emulator or A6000 "All-In-One keyboard" like A600/A1200, & CPU accelerator boards for Vintage Amigas. </br>
-[AmiCube v1.1](https://www.youtube.com/watch?v=hpB3OErhiJo) requires mod/bodge wires [Full Bus Data lines](https://www.youtube.com/watch?v=4Cq31N7NH9M&t=528s) </br>
+[AmiCube v1.1](https://www.youtube.com/watch?v=hpB3OErhiJo) requires [mod/bodge](https://www.youtube.com/watch?v=4Cq31N7NH9M&t=1274s) wire [Full Bus Data lines](https://www.youtube.com/watch?v=4Cq31N7NH9M&t=528s) </br>
 [Amibery](https://github.com/BlitterStudio/amiberry/releases) </br>
 [EMU68AGA-Pi3 Bare Metal](https://github.com/futureretrofusion/EMU68AGA-Bare-Metal) </br>
 
