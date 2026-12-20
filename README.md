@@ -188,6 +188,7 @@ Apollo [Vampire V4](https://www.apollo-computer.com/v4standalone.php) custom [64
 small stand alone complete FPGA emulator or A6000 "All-In-One keyboard" like A600/A1200, & CPU accelerator boards for Vintage Amigas. </br>
 [AmiCube v1.1](https://www.youtube.com/watch?v=hpB3OErhiJo) </br>
 [Amibery](https://github.com/BlitterStudio/amiberry/releases) </br>
+[EMU68AGA-Pi3 Bare Metal](https://github.com/futureretrofusion/EMU68AGA-Bare-Metal) </br>
 
 ## SOFTWARE
 There are many ABANDONWARE software titles "TOSEC", websites like [Myabandonware](https://www.myabandonware.com/browse/platform/amiga/) </br>
