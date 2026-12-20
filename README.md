@@ -487,10 +487,10 @@ Real 68k 060 gives : 75K Dhrystones, [56 Mflops & 78 MIPS](https://www.youtube.c
 3D Render Test 060 at 100MHz: [14 sec](https://www.youtube.com/watch?v=QFajUKxel1U&t=1114s) </br>
 Z3660 Emulated UAE JIT 040 100MHz: Dhry: 98K, [Mflops: 16, Mips: 102](https://www.youtube.com/watch?v=QFajUKxel1U&t=1144s) </br>
 3D REnder test: [1min 4sec "64sec"](https://www.youtube.com/watch?v=QFajUKxel1U&t=1206s) </br>
-[WARP 7060](https://amigawarp.eu/warp-7060-progress/) [YT](https://www.youtube.com/watch?v=DBjQ_mVEn5I&t=1136s) xSysinfo, Not the same vs. old Sysinfo. </br>
+[WARP 7060](https://amigawarp.eu/warp-7060-progress/) - [YT](https://www.youtube.com/watch?v=DBjQ_mVEn5I&t=1136s) xSysinfo, Not the same vs. old Sysinfo. </br>
 [BFG9060 Rev 0.2b](https://gitlab.com/MHeinrichs/a4000-tk) </br>
 [TF4060](https://alen.dreamhosters.com/terriblefire/tf4060-installation-and-instructions/) </br>
-[Z3660](https://github.com/shanshe/Z3660) </br>
+[Z3660](https://github.com/shanshe/Z3660) - [YT](https://www.youtube.com/watch?v=1ga2OOg1wIM&t=248s) </br>
 
 Dhrystones & Whetstone Not only measure Machine Integer & Floating performance, also compiler optimizations "cheating", </br>
 depends how was [compiled](https://github.com/Keith-S-Thompson/dhrystone/tree/master) from [source](https://github.com/varigit/arm_benchmarks/blob/master/whetstone/whetstone.c).[1](https://www.netlib.org/benchmark/index.html).[2](https://www.netlib.org/benchmark/dhry-c).[3](https://www.netlib.org/benchmark/whetstone.c).[4](https://www.netlib.org/benchmark/whetstonec).[5](http://www.roylongbottom.org.uk/whets.c).[6](https://git.ti.com/cgit/apps/arm_benchmarks/plain/whetstone/whetstone.c) results may vary. </br>
