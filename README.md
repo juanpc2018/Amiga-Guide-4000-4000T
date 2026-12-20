@@ -186,7 +186,7 @@ Emulating a complete PowerPC on x86_64 has High Power consumption, because older
 MISTer complete FPGA emulator based on [Terasic DE-10 Nano](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&No=1046) dev board + custom hats "i/o boards" </br>
 Apollo [Vampire V4](https://www.apollo-computer.com/v4standalone.php) custom [64-bit](http://www.apollo-core.com/index.htm?page=family&tl=7) [080](https://wiki.apollo-computer.com/doku.php?id=apollo_core:start) FPGA CPU accelerator "060 compatible" + [Super-AGA](http://www.apollo-core.com/index.htm?page=chipset) "AGA" compatible </br>
 small stand alone complete FPGA emulator or A6000 "All-In-One keyboard" like A600/A1200, & CPU accelerator boards for Vintage Amigas. </br>
-[AmiCube v1.1](https://www.youtube.com/watch?v=hpB3OErhiJo) </br>
+[AmiCube v1.1](https://www.youtube.com/watch?v=hpB3OErhiJo) requires mod/bodge wires [Full Bus Data lines](https://www.youtube.com/watch?v=4Cq31N7NH9M&t=528s) </br>
 [Amibery](https://github.com/BlitterStudio/amiberry/releases) </br>
 [EMU68AGA-Pi3 Bare Metal](https://github.com/futureretrofusion/EMU68AGA-Bare-Metal) </br>
 
@@ -482,7 +482,7 @@ Some SW use more Floating point math [Whetsones](https://en.wikipedia.org/wiki/W
 Mflops & Mips are equivalent to Wheatstones, Not Dhrystones. </br>
 [3D Render Test](https://www.youtube.com/watch?v=yYZZ8_PfkGw&t=240s) </br>
 
-Vampire V4+ FPGA gives 150k Dhrystones, [80 Mflops & 159 Mips](https://www.youtube.com/watch?v=5KnrTEJQJ5A&t=147s), [Standalone](https://www.youtube.com/watch?v=86uamW4c-dY&t=21s)  </br>
+Vampire V4+ FPGA gives 150k Dhry | [80 Mflops | 159 Mips](https://www.youtube.com/watch?v=5KnrTEJQJ5A&t=147s), [Standalone](https://www.youtube.com/watch?v=86uamW4c-dY&t=21s)  </br>
 
 Real 68k 060 gives : 75K Dhrystones, [56 Mflops & 78 MIPS](https://www.youtube.com/watch?v=cgE1xg1xCZ0&t=2280s) at 100MHz BFG or [Z3660](https://www.youtube.com/watch?v=QFajUKxel1U&t=1068s), Cyberstorm at [80MHz](https://www.youtube.com/watch?v=nCpYvqkm4uQ&t=129s), TF at [62MHZ](https://www.youtube.com/watch?v=skU70bb-5ak&t=19s) Mflops: 50 MIPS: 92 Dhry: 88k, Cyber Mk2 at [50MHz](https://www.youtube.com/watch?v=njrPRXdweOE&t=510s) Dhry: 37K, Mflops: 28, Mips: 39 [Other same](https://www.youtube.com/watch?v=WYhhExBa1k0&t=222s) </br>
 3D Render Test 060 at 100MHz: [14 sec](https://www.youtube.com/watch?v=QFajUKxel1U&t=1114s) </br>
