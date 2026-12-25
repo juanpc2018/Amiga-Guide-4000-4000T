@@ -448,6 +448,8 @@ https://wiki.amiga.org/index.php/Amiga_Stores </br>
 even if were never designed to do so. </br>
 Also fixes incompatibility issues between different kickstarts & Amiga models. </br>
 a more advanced version of ReloKick ? </br>
+Carrousel mode requires a Joypad with 2 select / start buttons. </br>
+Workbench mode requires placing libraries in folders and Kickstart Rom 1.3 from A500 </br>
 
 http://www.whdload.de/ </br>
 https://eab.abime.net/showthread.php?t=38299 </br>
@@ -558,6 +560,28 @@ posix Linux gcc tools port to Amiga called GeekGadgets v1 v1.5 v2. </br>
 Amiga Developer CD v1.1 v2.1 </br>
 Devpac for Amiga </br>
 Smaller / independent developers without access to University MainFrames MVS/VMS had to compile Native. </br>
+
+**Modern "IDE":** </br>
+2 methods: </br>
+VScode [Extension method](https://www.youtube.com/watch?v=IpuhKWG3vTY&t=243s) with 68k cli compilers... </br>
+[Stand Alone:](https://www.youtube.com/watch?v=usfLiWsouCI&list=PLp_QNRIYljFrHmrrTYCyWQeJDNuGh3ibo) Custom script to emulate Extension in stand alone. </br>
+[DutchRetroGuy 68k src code](https://github.com/DutchRetroGuy/AmigaCoding) </br>
+
+https://github.com/prb28/vscode-amiga-assembly </br>
+https://marketplace.visualstudio.com/items?itemName=prb28.amiga-assembly </br>
+
+NDK </br>
+[Visual Studio Code:](https://code.visualstudio.com/)  </br>
+[Amiga NDK 3.9:](https://os.amigaworld.de/index.php?lang=en&page=12) </br>
+Licensed Amiga [Kickstart ROMs](https://www.amigaforever.com/):  </br>
+Open source [AROS](http://www.aros.org/) Kickstart ROMS:  </br>
+
+Alternative to VSCode & Extension: </br>
+[Stand-Alone](https://www.chibiakumas.com/68000/platform.php#LessonP6) Method "chibiakumas" </br>
+Bitplane </br>
+[68K DevTools](https://www.chibiakumas.com/68000/68000DevTools.php) </br>
+[chibiakumas demo src 68k code](https://www.chibiakumas.com/68000/sources.7z) </br>
+
 
 ### Examples: 
 
