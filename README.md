@@ -500,16 +500,16 @@ Z3660 Emulated UAE JIT 040 100MHz: Dhry: 98K, [Mflops: 16, Mips: 102](https://ww
 128310 Dhry | 133.93 Mips | 16.76 Mflops </br>
 
 Sysinfo [4.0](https://www.youtube.com/watch?v=1ga2OOg1wIM&t=6255s) </br>
-129677 Dhry | 135.36 Mips | 771.96 Mflops | 6.00 Chip </br>
-Sysinfo [4.4](https://www.youtube.com/watch?v=1ga2OOg1wIM&t=6312s)
-126 Dhry | 132.28 Mips | 16.51 Mflops | 2.12 Chip </br>
+129,677 Dhry | 135.36 Mips | 771.96 Mflops | 6.00 Chip </br>
+Sysinfo [4.4](https://www.youtube.com/watch?v=1ga2OOg1wIM&t=6312s) </br>
+126,xxx Dhry | 132.28 Mips | 16.51 Mflops | 2.12 Chip </br>
 
-040.lib Real CPU 060 [50MHz](https://www.youtube.com/watch?v=1ga2OOg1wIM&t=2953s </br> </br>
-37615 Dhry | 39.26 MIPS | Mflops N/A </br>
+040.lib Real CPU 060 [50MHz](https://www.youtube.com/watch?v=1ga2OOg1wIM&t=2953s) </br> </br>
+37,615 Dhry | 39.26 MIPS | Mflops N/A </br>
 No FPU </br>
 MMU = True </br>
 040.lib [100MHz Real 060](https://www.youtube.com/watch?v=1ga2OOg1wIM?t=3080s) </br>
-75284 Dhry | 78.58 MIPS | Mflops N/A </br>
+75,284 Dhry | 78.58 MIPS | Mflops N/A </br>
 
 Dhrystones & Whetstone Not only measure Machine Integer & Floating performance, also compiler optimizations "cheating", </br>
 depends how was [compiled](https://github.com/Keith-S-Thompson/dhrystone/tree/master) from [source](https://github.com/varigit/arm_benchmarks/blob/master/whetstone/whetstone.c).[1](https://www.netlib.org/benchmark/index.html).[2](https://www.netlib.org/benchmark/dhry-c).[3](https://www.netlib.org/benchmark/whetstone.c).[4](https://www.netlib.org/benchmark/whetstonec).[5](http://www.roylongbottom.org.uk/whets.c).[6](https://git.ti.com/cgit/apps/arm_benchmarks/plain/whetstone/whetstone.c) results may vary. </br>
