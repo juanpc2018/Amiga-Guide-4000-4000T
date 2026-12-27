@@ -36,6 +36,7 @@ ECS Agnus Chip: 8372B. </br>
 ECS Denise Chip: 8373R4 + KickStart 2.04 or higher, </br>
 but A1200 & A4000 are Next Gen: Zorro-3, AGA. </br>
 Vampire V4 SuperAGA is Unofficial / proposed Next Gen. </br>
+[AGA-Storm](https://astair86.itch.io/aga-storm) allows Amigas without AGA 500/600/1k/2k to have AGA using PiStorm Pi3/4 </br>
 
 The Only mistake in the Amiga, in my opinion was removing the [SID 6581](https://en.wikipedia.org/wiki/MOS_Technology_6581) Analog Audio Synth from the C64 / C128/D / [C65](https://en.wikipedia.org/wiki/Commodore_65) </br>
 Around same era, PC's were having Yamaha 4-Op Synths "Adlib compatible", MIDI Roland MT-32, up to 32MB Waveform GM Sampler soundcards AWE64 based on E-mu / Ensoniq technology. </br>
