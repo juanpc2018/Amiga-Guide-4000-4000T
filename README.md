@@ -191,7 +191,7 @@ small stand alone complete FPGA emulator or A6000 "All-In-One keyboard" like A60
 [SiDi128](https://www.youtube.com/watch?v=4Cq31N7NH9M&t=1359s) complete FPGA with [060 xSysinfo 0.12](https://www.youtube.com/watch?v=63MIVPYr8JI&t=548s) </br>
 [Amibery](https://github.com/BlitterStudio/amiberry/releases) </br>
 [EMU68AGA-Pi3 Bare Metal](https://github.com/futureretrofusion/EMU68AGA-Bare-Metal) </br>
-[Pi4000](https://github.com/simplemusic-repo/Pi4000/releases) based on Emu68k </br>
+[Pi4000](https://github.com/simplemusic-repo/Pi4000/releases) Bare Metal based on [Emu68k](https://github.com/michalsc/Emu68) </br>
 
 ## SOFTWARE
 There are many ABANDONWARE software titles "TOSEC", websites like [Myabandonware](https://www.myabandonware.com/browse/platform/amiga/) </br>
