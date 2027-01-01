@@ -731,3 +731,5 @@ Amiga port needs much more work in the Music. </br>
 
 https://robsmith-dev.itch.io/ </br>
 Quake for [68060 without FPU](https://aminet.net/package/game/shoot/tfquake) - [68LC060](https://www.youtube.com/watch?v=9xGHXUM0CwQ) </br>
+
+**How [CopyLock](https://www.youtube.com/watch?v=af1C7RyPwN0) Floppy Protection Worked / Fooled X-Copy**
